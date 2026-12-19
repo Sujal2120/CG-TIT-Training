@@ -1,0 +1,15 @@
+# Ignore Java compiled files
+*.class
+
+# Ignore build folders
+bin/
+target/
+build/
+
+# Ignore IDE files
+.project
+.classpath
+.settings/
+
+# VS Code settings
+.vscode/
