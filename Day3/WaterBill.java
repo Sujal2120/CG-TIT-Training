@@ -43,4 +43,3 @@ public class WaterBill {
         sc.close();
     }
 }
-2
